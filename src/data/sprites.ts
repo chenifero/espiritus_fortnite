@@ -23,18 +23,13 @@ export type Season = {
   description: string
 }
 
+/** De la más nueva a la más antigua: el listado y los filtros siguen este orden. */
 export const seasons: Season[] = [
   {
-    id: 'c6',
-    name: 'Capítulo 6 (T1–T3)',
-    shortName: 'Cap. 6',
-    description: 'Espíritus lanzables: se tiraban al suelo o se alimentaban.',
-  },
-  {
-    id: 'c7t3',
-    name: 'Capítulo 7 T3 «Runners»',
-    shortName: 'C7 T3',
-    description: 'Se equipan en su ranura, suben de nivel y se extraen para coleccionarlos.',
+    id: 'c7ms',
+    name: 'Capítulo 7 Minitemporada «Treasure Hunters»',
+    shortName: 'C7 Mini',
+    description: 'Espíritus piratas (v43.00, 1/11/2026), con la variante nueva Afortunado.',
   },
   {
     id: 'c7t4',
@@ -43,10 +38,16 @@ export const seasons: Season[] = [
     description: 'Todos suben de nivel y mejoran su efecto en cada nivel.',
   },
   {
-    id: 'c7ms',
-    name: 'Capítulo 7 Minitemporada «Treasure Hunters»',
-    shortName: 'C7 Mini',
-    description: 'Espíritus piratas (v43.00, 1/11/2026), con la variante nueva Afortunado.',
+    id: 'c7t3',
+    name: 'Capítulo 7 T3 «Runners»',
+    shortName: 'C7 T3',
+    description: 'Se equipan en su ranura, suben de nivel y se extraen para coleccionarlos.',
+  },
+  {
+    id: 'c6',
+    name: 'Capítulo 6 (T1–T3)',
+    shortName: 'Cap. 6',
+    description: 'Espíritus lanzables: se tiraban al suelo o se alimentaban.',
   },
 ]
 

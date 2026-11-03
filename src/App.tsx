@@ -6,11 +6,13 @@ import { Filters, type FilterState } from './components/Filters'
 import { OnboardingInstall } from './components/OnboardingInstall'
 import { OnboardingUsage } from './components/OnboardingUsage'
 import { ProgressHeader } from './components/ProgressHeader'
+import { SeasonSection } from './components/SeasonSection'
 import { SpriteCard } from './components/SpriteCard'
 import { SpriteSheet } from './components/SpriteSheet'
 import { seasons, sprites } from './data/sprites'
-import { spriteProgress } from './lib/cards'
+import { ownedCards, spriteProgress, totalCards } from './lib/cards'
 import { useAuth } from './lib/useAuth'
+import { useCollapsedSeasons } from './lib/useCollapsedSeasons'
 import { useCollection } from './lib/useCollection'
 import { useOnboarding } from './lib/useOnboarding'
 import { useScrollCollapse } from './lib/useScrollCollapse'
@@ -26,6 +28,7 @@ export default function App() {
   const { cards, cycle, setMany } = useCollection(user?.id ?? null)
   const onboarding = useOnboarding()
   const collapsed = useScrollCollapse()
+  const folded = useCollapsedSeasons()
   const [openId, setOpenId] = useState<string | null>(null)
   const [filters, setFilters] = useState<FilterState>({
     query: '',
@@ -99,32 +102,33 @@ export default function App() {
             }
           />
         ) : (
-          grouped.map(({ season, items }) => (
-            <section key={season.id} className="mb-9">
-              <div className="mb-3">
-                <h2
-                  className="font-display text-[0.95rem] font-extrabold uppercase tracking-wide text-ash"
-                  style={{ fontStretch: '112%' }}
-                >
-                  {season.name}
-                </h2>
-                <p className="mt-0.5 max-w-prose text-[0.8rem] leading-snug text-dust">
-                  {season.description}
-                </p>
-              </div>
-
-              <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
-                {items.map((sprite) => (
-                  <SpriteCard
-                    key={sprite.id}
-                    sprite={sprite}
-                    cards={cards}
-                    onOpen={() => setOpenId(sprite.id)}
-                  />
-                ))}
-              </div>
-            </section>
-          ))
+          grouped.map(({ season, items }) => {
+            const all = sprites.filter((s) => s.season === season.id)
+            // Buscando o filtrando por temporada, plegar escondería lo que se pide.
+            const locked = filters.query.trim() !== '' || filters.season === season.id
+            return (
+              <SeasonSection
+                key={season.id}
+                season={season}
+                got={ownedCards(all, cards)}
+                total={totalCards(all)}
+                open={locked || !folded.collapsed.has(season.id)}
+                locked={locked}
+                onToggle={() => folded.toggle(season.id)}
+              >
+                <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+                  {items.map((sprite) => (
+                    <SpriteCard
+                      key={sprite.id}
+                      sprite={sprite}
+                      cards={cards}
+                      onOpen={() => setOpenId(sprite.id)}
+                    />
+                  ))}
+                </div>
+              </SeasonSection>
+            )
+          })
         )}
       </main>
 
