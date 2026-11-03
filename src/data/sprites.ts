@@ -1,6 +1,6 @@
 export type Rarity = 'raro' | 'epico' | 'legendario' | 'mitico'
 
-export type SeasonId = 'c6' | 'c7t3' | 'c7t4'
+export type SeasonId = 'c6' | 'c7t3' | 'c7t4' | 'c7ms'
 
 export type Sprite = {
   id: string
@@ -41,6 +41,12 @@ export const seasons: Season[] = [
     name: 'Capítulo 7 T4 «Override»',
     shortName: 'C7 T4',
     description: 'Todos suben de nivel y mejoran su efecto en cada nivel.',
+  },
+  {
+    id: 'c7ms',
+    name: 'Capítulo 7 Minitemporada «Treasure Hunters»',
+    shortName: 'C7 Mini',
+    description: 'Espíritus piratas (v43.00, 1/11/2026), con la variante nueva Afortunado.',
   },
 ]
 
@@ -324,6 +330,8 @@ export const sprites: Sprite[] = [
   // ─── Capítulo 7 T4 «Override» ───
   // Rebuscador, El Ciervo, Vampiro y Embestida espectral llegaron con la
   // actualización de Halloween (1/10/2026); su arte y datos salen de spritelocker.com.
+  // Miel y Sauce de un deseo se añadieron después, también desde spritelocker, igual
+  // que la variante Quack de Jonesy, Arbustín, Aventurero, Klombo y Embestida espectral.
   {
     id: 'jonesy',
     name: 'Jonesy',
@@ -468,6 +476,16 @@ export const sprites: Sprite[] = [
     kind: 'equipable',
   },
   {
+    id: 'miel',
+    name: 'Miel',
+    nameEn: 'Honey',
+    season: 'c7t4',
+    rarity: 'epico',
+    ability: 'Al dañar con un arma a distancia, probabilidad de que salgan abejas donde impacta.',
+    versions: 6,
+    kind: 'equipable',
+  },
+  {
     id: 'killswitch',
     name: 'Killswitch',
     season: 'c7t4',
@@ -549,6 +567,16 @@ export const sprites: Sprite[] = [
     season: 'c7t4',
     rarity: 'mitico',
     ability: 'Salta en el aire para lanzarte y atravesar algunos objetos; las cargas se recuperan con el tiempo.',
+    versions: 7,
+    kind: 'equipable',
+  },
+  {
+    id: 'sauce-de-un-deseo',
+    name: 'Sauce de un deseo',
+    nameEn: 'One Wish Willow',
+    season: 'c7t4',
+    rarity: 'mitico',
+    ability: 'Te quedas los espíritus equipados de quien eliminas y empuja lo que tienes cerca al recibir daño. Si te lo quitas, te marca en el mapa.',
     versions: 6,
     kind: 'equipable',
   },
@@ -560,6 +588,131 @@ export const sprites: Sprite[] = [
     rarity: 'mitico',
     ability: 'Coronas extra al ganar; solo sube ganando partidas. Desbloquea variantes al dominarlo.',
     versions: 5,
+    kind: 'equipable',
+  },
+
+  // ─── Capítulo 7 Minitemporada «Treasure Hunters» ───
+  // Llegó con la v43.00 (1/11/2026). Datos y arte de spritelocker.com; la rareza
+  // sigue a spritelocker, que en 5 de ellos no coincide con spritecatch.
+  // Caracolófono y Dulces sueños solo tienen carta Normal.
+  {
+    id: 'banano-pelado',
+    name: 'Banano pelado',
+    nameEn: "Halfpeel'd",
+    season: 'c7ms',
+    rarity: 'raro',
+    ability: 'Marca las eliminaciones en el mapa; el radio aumenta con cada nivel.',
+    versions: 2,
+    kind: 'equipable',
+  },
+  {
+    id: 'plumitas',
+    name: 'Plumitas',
+    nameEn: 'Re-Pete',
+    season: 'c7ms',
+    rarity: 'raro',
+    ability: 'Recargas más rápido, con probabilidad de recuperar munición al recargar.',
+    versions: 2,
+    kind: 'equipable',
+  },
+  {
+    id: 'barry',
+    name: 'Barry',
+    nameEn: "Barry O'Fish",
+    season: 'c7ms',
+    rarity: 'raro',
+    ability: 'Gastas menos resistencia al esprintar en el agua; al nivel máximo, subidón.',
+    versions: 2,
+    kind: 'equipable',
+  },
+  {
+    id: 'orientador',
+    name: 'Orientador',
+    nameEn: 'Wayfinder',
+    season: 'c7ms',
+    rarity: 'raro',
+    ability: 'Revela espíritus cercanos y da más objetos al abrir cofres enterrados.',
+    versions: 2,
+    kind: 'equipable',
+  },
+  {
+    id: 'gatisoro',
+    name: 'Gatisoro',
+    nameEn: 'Chester',
+    season: 'c7ms',
+    rarity: 'epico',
+    ability: 'Probabilidad de botín extra en cofres del tesoro y sin daño por caída.',
+    versions: 2,
+    kind: 'equipable',
+  },
+  {
+    id: 'mar',
+    name: 'Mar',
+    nameEn: 'Kelper',
+    season: 'c7ms',
+    rarity: 'epico',
+    ability: 'Recuperas salud con el tiempo mientras estás en el agua.',
+    versions: 2,
+    kind: 'equipable',
+  },
+  {
+    id: 'buscarrutas',
+    name: 'Buscarrutas',
+    nameEn: 'Exmarks',
+    season: 'c7ms',
+    rarity: 'epico',
+    ability: 'Revela mapas del tesoro y carteles de Se busca; al máximo genera un mapa del tesoro.',
+    versions: 2,
+    kind: 'equipable',
+  },
+  {
+    id: 'tintonio-pequeno',
+    name: 'Tintonio pequeño',
+    nameEn: "Lil' Squibbly",
+    season: 'c7ms',
+    rarity: 'epico',
+    ability: 'Saltar a un banco de pesca lo pesca y te da botín extra.',
+    versions: 2,
+    kind: 'equipable',
+  },
+  {
+    id: 'caracolofono',
+    name: 'Caracolófono',
+    nameEn: 'Transponder Snail',
+    season: 'c7ms',
+    rarity: 'legendario',
+    ability: 'Recursos extra al recogerlos; los compañeros que lo lleven también reciben.',
+    versions: 1,
+    kind: 'equipable',
+  },
+  {
+    id: 'lil-flacko',
+    name: 'Lil Flacko',
+    nameEn: "Lil' Flacko",
+    season: 'c7ms',
+    rarity: 'legendario',
+    ability: 'Al aterrizar crea una onda expansiva que empuja a los enemigos.',
+    versions: 2,
+    kind: 'equipable',
+  },
+  {
+    id: 'saqueacofres',
+    name: 'Saqueacofres',
+    nameEn: 'Plundarrgh',
+    season: 'c7ms',
+    rarity: 'mitico',
+    ability: 'Abrir un cofre te da más velocidad de pico y de movimiento.',
+    versions: 2,
+    kind: 'equipable',
+  },
+  {
+    id: 'dulces-suenos',
+    name: 'Dulces sueños',
+    nameEn: 'Sweet Dreams',
+    season: 'c7ms',
+    rarity: 'mitico',
+    ability: 'Un objeto aleatorio en cada nivel; al máximo explota con botín mítico.',
+    versions: 1,
     kind: 'equipable',
   },
 ]

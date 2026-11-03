@@ -14,6 +14,8 @@ const baseImages = images as Record<string, { file: string; kind: 'icon' | 'art'
 type CatalogEntry = {
   catch: string | null
   locker?: string
+  /** Carpeta de temporada en spritelocker; c7s4 si falta. */
+  lockerSeason?: string
   variants: Record<string, string | null>
 }
 const catalogById = catalog as Record<string, CatalogEntry>
@@ -32,6 +34,7 @@ const ORDER: VariantId[] = [
   'loot-hacker',
   'bounty-hunter',
   'trick-or-treat',
+  'fortune',
 ]
 
 /**

@@ -13,6 +13,7 @@ export type VariantId =
   | 'loot-hacker'
   | 'bounty-hunter'
   | 'trick-or-treat'
+  | 'fortune'
 
 export type Variant = {
   id: VariantId
@@ -23,7 +24,7 @@ export type Variant = {
 }
 
 export const variants: Variant[] = [
-  { id: 'base', name: 'Base', perk: 'Solo la habilidad normal.', seasons: ['c6', 'c7t3', 'c7t4'] },
+  { id: 'base', name: 'Base', perk: 'Solo la habilidad normal.', seasons: ['c6', 'c7t3', 'c7t4', 'c7ms'] },
   {
     id: 'gold',
     name: 'Oro',
@@ -58,7 +59,7 @@ export const variants: Variant[] = [
     id: 'quack',
     name: 'Quack',
     perk: 'Comparte el 50 % de la XP que gana con tus demás espíritus. Se consigue por maestría.',
-    seasons: ['c7t3'],
+    seasons: ['c7t3', 'c7t4'],
   },
   {
     id: 'gem',
@@ -89,6 +90,12 @@ export const variants: Variant[] = [
     name: 'Truco o trato',
     perk: 'Variante de Halloween (1/10/2026). Su bono aún no está confirmado.',
     seasons: ['c7t4'],
+  },
+  {
+    id: 'fortune',
+    name: 'Afortunado',
+    perk: 'Revela los cofres cercanos (según spritecatch; spritelocker aún no lo da por confirmado).',
+    seasons: ['c7ms'],
   },
 ]
 

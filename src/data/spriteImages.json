@@ -23,6 +23,14 @@
     "file": "aventurero.png",
     "kind": "icon"
   },
+  "banano-pelado": {
+    "file": "banano-pelado.png",
+    "kind": "icon"
+  },
+  "barry": {
+    "file": "barry.png",
+    "kind": "icon"
+  },
   "batman": {
     "file": "batman.png",
     "kind": "icon"
@@ -33,6 +41,14 @@
   },
   "burnt-peanut": {
     "file": "burnt-peanut.png",
+    "kind": "icon"
+  },
+  "buscarrutas": {
+    "file": "buscarrutas.png",
+    "kind": "icon"
+  },
+  "caracolofono": {
+    "file": "caracolofono.png",
     "kind": "icon"
   },
   "corona-victoria": {
@@ -49,6 +65,10 @@
   },
   "demoniaco": {
     "file": "demoniaco.png",
+    "kind": "icon"
+  },
+  "dulces-suenos": {
+    "file": "dulces-suenos.png",
     "kind": "icon"
   },
   "el-ciervo": {
@@ -73,6 +93,10 @@
   },
   "fuego": {
     "file": "fuego.png",
+    "kind": "icon"
+  },
+  "gatisoro": {
+    "file": "gatisoro.png",
     "kind": "icon"
   },
   "impulso-c6": {
@@ -107,12 +131,24 @@
     "file": "klombo.png",
     "kind": "icon"
   },
+  "lil-flacko": {
+    "file": "lil-flacko.png",
+    "kind": "icon"
+  },
   "llama-saqueadora": {
     "file": "llama-saqueadora.png",
     "kind": "icon"
   },
+  "mar": {
+    "file": "mar.png",
+    "kind": "icon"
+  },
   "mega-man": {
     "file": "mega-man.png",
+    "kind": "icon"
+  },
+  "miel": {
+    "file": "miel.png",
     "kind": "icon"
   },
   "morgana": {
@@ -121,6 +157,10 @@
   },
   "onigiri": {
     "file": "onigiri.png",
+    "kind": "icon"
+  },
+  "orientador": {
+    "file": "orientador.png",
     "kind": "icon"
   },
   "parca": {
@@ -137,6 +177,10 @@
   },
   "pez": {
     "file": "pez.png",
+    "kind": "icon"
+  },
+  "plumitas": {
+    "file": "plumitas.png",
     "kind": "icon"
   },
   "pollo": {
@@ -165,6 +209,14 @@
   },
   "rey": {
     "file": "rey.png",
+    "kind": "icon"
+  },
+  "saqueacofres": {
+    "file": "saqueacofres.png",
+    "kind": "icon"
+  },
+  "sauce-de-un-deseo": {
+    "file": "sauce-de-un-deseo.png",
     "kind": "icon"
   },
   "seven": {
@@ -197,6 +249,10 @@
   },
   "tierra": {
     "file": "tierra.png",
+    "kind": "icon"
+  },
+  "tintonio-pequeno": {
+    "file": "tintonio-pequeno.png",
     "kind": "icon"
   },
   "vampiro": {

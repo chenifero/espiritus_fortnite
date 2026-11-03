@@ -1,11 +1,13 @@
 // Descarga desde spritelocker.com el arte marcado como "spritelocker" en
 // src/data/spriteVariants.json y lo convierte a PNG (allí se sirve en .webp).
 //
-//   node scripts/fetch-spritelocker.mjs
+//   node scripts/fetch-spritelocker.mjs            todo lo marcado "spritelocker"
+//   node scripts/fetch-spritelocker.mjs miel mar   solo esos espíritus
 //
 // Usa el slug `locker` de cada espíritu, o `catch` sin guiones si no lo tiene
 // (spritelocker escribe los slugs pegados: crashbandicoot, stormscout...).
-// Necesita ffmpeg en el PATH para la conversión.
+// La carpeta de temporada es `lockerSeason` (c7s4 si no se indica; la
+// minitemporada usa c7ms). Necesita ffmpeg en el PATH para la conversión.
 
 import { execFile } from 'node:child_process'
 import { mkdir, readFile, unlink } from 'node:fs/promises'
@@ -31,6 +33,8 @@ const LOCKER_VARIANT = {
   'loot-hacker': 'loothacker',
   'bounty-hunter': 'bountyhunter',
   'trick-or-treat': 'tricktreat',
+  quack: 'quack',
+  fortune: 'jeweled',
 }
 
 /** Slugs de spritelocker que no salen de quitar los guiones al de spritecatch. */
@@ -66,14 +70,17 @@ async function download(url, dest) {
 async function main() {
   await mkdir(OUT_VARIANTS, { recursive: true })
   const catalog = JSON.parse(await readFile(CATALOG, 'utf8'))
+  const only = new Set(process.argv.slice(2))
   let ok = 0
   const failed = []
 
   for (const [id, entry] of Object.entries(catalog)) {
+    if (only.size && !only.has(id)) continue
     const slug = lockerSlug(entry)
+    const season = entry.lockerSeason ?? 'c7s4'
     for (const [variant, source] of Object.entries(entry.variants)) {
       if (source !== 'spritelocker') continue
-      const url = `https://spritelocker.com/sprites/c7s4/${slug}_${LOCKER_VARIANT[variant]}.webp`
+      const url = `https://spritelocker.com/sprites/${season}/${slug}_${LOCKER_VARIANT[variant]}.webp`
       const dest =
         variant === 'base'
           ? resolve(OUT, `${id}.png`)
