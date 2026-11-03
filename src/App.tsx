@@ -3,6 +3,7 @@ import { SearchX } from 'lucide-react'
 import { useMemo, useState } from 'react'
 import { AuthBar } from './components/AuthBar'
 import { Filters, type FilterState } from './components/Filters'
+import { NewsSheet } from './components/NewsSheet'
 import { OnboardingInstall } from './components/OnboardingInstall'
 import { OnboardingUsage } from './components/OnboardingUsage'
 import { ProgressHeader } from './components/ProgressHeader'
@@ -14,6 +15,7 @@ import { ownedCards, spriteProgress, totalCards } from './lib/cards'
 import { useAuth } from './lib/useAuth'
 import { useCollapsedSeasons } from './lib/useCollapsedSeasons'
 import { useCollection } from './lib/useCollection'
+import { useNews } from './lib/useNews'
 import { useOnboarding } from './lib/useOnboarding'
 import { useScrollCollapse } from './lib/useScrollCollapse'
 
@@ -27,6 +29,7 @@ export default function App() {
   const { user } = useAuth()
   const { cards, cycle, setMany } = useCollection(user?.id ?? null)
   const onboarding = useOnboarding()
+  const news = useNews()
   const collapsed = useScrollCollapse()
   const folded = useCollapsedSeasons()
   const [openId, setOpenId] = useState<string | null>(null)
@@ -174,6 +177,7 @@ export default function App() {
       {onboarding.stage === 'instalar' && (
         <OnboardingInstall signedIn={Boolean(user)} onClose={onboarding.closeInstall} />
       )}
+      {onboarding.stage === null && news.open && <NewsSheet onClose={news.close} />}
 
       <Analytics />
     </div>
