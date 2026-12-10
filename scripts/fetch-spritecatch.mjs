@@ -2,6 +2,7 @@
 //
 //   node scripts/fetch-spritecatch.mjs              solo la carta base de cada espíritu
 //   node scripts/fetch-spritecatch.mjs --variants   además todas las variantes
+//   node scripts/fetch-spritecatch.mjs --variants fin nox   solo esos espíritus
 //
 // Las bases van a public/sprites/<id>.png y las variantes a
 // public/sprites/variants/<id>-<variante>.png.
@@ -23,6 +24,7 @@ const UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
 
 const withVariants = process.argv.includes('--variants')
+const only = new Set(process.argv.slice(2).filter((a) => !a.startsWith('--')))
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 
 async function download(url, dest) {
@@ -67,6 +69,7 @@ async function main() {
   const skipped = []
 
   for (const [id, { catch: slug, variants }] of Object.entries(catalog)) {
+    if (only.size && !only.has(id)) continue
     // Sin slug no está publicado en spritecatch: sus variantes se quedan sin arte.
     if (!slug) {
       skipped.push(id)

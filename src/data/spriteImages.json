@@ -27,6 +27,10 @@
     "file": "banano-pelado.png",
     "kind": "icon"
   },
+  "bandido": {
+    "file": "bandido.png",
+    "kind": "icon"
+  },
   "barry": {
     "file": "barry.png",
     "kind": "icon"
@@ -39,6 +43,10 @@
     "file": "blinky.png",
     "kind": "icon"
   },
+  "burdie": {
+    "file": "burdie.png",
+    "kind": "icon"
+  },
   "burnt-peanut": {
     "file": "burnt-peanut.png",
     "kind": "icon"
@@ -47,8 +55,16 @@
     "file": "buscarrutas.png",
     "kind": "icon"
   },
+  "camuflaje": {
+    "file": "camuflaje.png",
+    "kind": "icon"
+  },
   "caracolofono": {
     "file": "caracolofono.png",
+    "kind": "icon"
+  },
+  "cirujano": {
+    "file": "cirujano.png",
     "kind": "icon"
   },
   "corona-victoria": {
@@ -71,6 +87,10 @@
     "file": "dulces-suenos.png",
     "kind": "icon"
   },
+  "durrry": {
+    "file": "durrry.png",
+    "kind": "icon"
+  },
   "el-ciervo": {
     "file": "el-ciervo.png",
     "kind": "icon"
@@ -89,6 +109,10 @@
   },
   "fantasma": {
     "file": "fantasma.png",
+    "kind": "icon"
+  },
+  "fin": {
+    "file": "fin.png",
     "kind": "icon"
   },
   "fuego": {
@@ -135,12 +159,20 @@
     "file": "lil-flacko.png",
     "kind": "icon"
   },
+  "lil-uzi-vert-jr": {
+    "file": "lil-uzi-vert-jr.png",
+    "kind": "icon"
+  },
   "llama-saqueadora": {
     "file": "llama-saqueadora.png",
     "kind": "icon"
   },
   "mar": {
     "file": "mar.png",
+    "kind": "icon"
+  },
+  "mecanico": {
+    "file": "mecanico.png",
     "kind": "icon"
   },
   "mega-man": {
@@ -151,8 +183,20 @@
     "file": "miel.png",
     "kind": "icon"
   },
+  "mini-miku": {
+    "file": "mini-miku.png",
+    "kind": "icon"
+  },
   "morgana": {
     "file": "morgana.png",
+    "kind": "icon"
+  },
+  "motitas": {
+    "file": "motitas.png",
+    "kind": "icon"
+  },
+  "nox": {
+    "file": "nox.png",
     "kind": "icon"
   },
   "onigiri": {
@@ -161,6 +205,10 @@
   },
   "orientador": {
     "file": "orientador.png",
+    "kind": "icon"
+  },
+  "paladin": {
+    "file": "paladin.png",
     "kind": "icon"
   },
   "parca": {
@@ -227,12 +275,20 @@
     "file": "shadow.png",
     "kind": "icon"
   },
+  "sir-oscar": {
+    "file": "sir-oscar.png",
+    "kind": "icon"
+  },
   "sonador": {
     "file": "sonador.png",
     "kind": "icon"
   },
   "sonic": {
     "file": "sonic.png",
+    "kind": "icon"
+  },
+  "squiplash": {
+    "file": "squiplash.png",
     "kind": "icon"
   },
   "striker": {
@@ -261,6 +317,10 @@
   },
   "vini-jr": {
     "file": "vini-jr.png",
+    "kind": "icon"
+  },
+  "zee": {
+    "file": "zee.png",
     "kind": "icon"
   }
 }

@@ -1,9 +1,9 @@
 import { useState } from 'react'
 
 /** Cambia este id al publicar novedades nuevas: el aviso vuelve a salir a todos. */
-const NEWS_ID = '2026-11-03'
+const NEWS_ID = '2026-12-10'
 /** A partir de este día el aviso ya no se enseña a quien no lo haya visto. */
-const NEWS_UNTIL = '2026-11-17'
+const NEWS_UNTIL = '2026-12-24'
 
 const KEY = 'espiritus:novedades:visto'
 const KEY_USAGE = 'espiritus:onboarding:uso:v1'

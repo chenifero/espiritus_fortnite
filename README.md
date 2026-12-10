@@ -23,9 +23,9 @@
 
 ## Qué es esto
 
-Fortnite ha tenido **48 espíritus** repartidos en tres temporadas (Capítulo 6, Capítulo 7 T3 «Runners» y Capítulo 7 T4 «Override»), cada uno con su propio set de cartas y variantes (base, oro, gominola, galaxia, holofoil, gema...). No hay ninguna forma oficial de llevar la cuenta de cuáles tienes y cuáles te faltan — así que esta app lo hace.
+Fortnite ha tenido **81 espíritus** repartidos en cinco temporadas (Capítulo 6, Capítulo 7 T3 «Runners», Capítulo 7 T4 «Override», la Minitemporada pirata del Capítulo 7 y Capítulo 8 T1 «Infinite»), cada uno con su propio set de cartas y variantes (base, oro, gominola, galaxia, holofoil, gema, afortunado, maldito, infinito...). No hay ninguna forma oficial de llevar la cuenta de cuáles tienes y cuáles te faltan — así que esta app lo hace.
 
-- 📋 **220 cartas coleccionables** con arte propio, agrupadas por temporada y espíritu.
+- 📋 **361 cartas coleccionables** con arte propio, agrupadas por temporada y espíritu.
 - ✅ Cada carta pasa por tres estados con un solo toque: **no la tienes → la tienes → la has dominado**.
 - 🔁 **Sin duplicados entre temporadas**: si un espíritu reaparece con el mismo nombre en otra temporada (Agua, Tierra, Aire), cuenta como uno solo — lo que ya conseguiste no vuelve a pedirse.
 - 🔍 Búsqueda, y filtros por temporada, rareza y progreso (todo / completos / me faltan).

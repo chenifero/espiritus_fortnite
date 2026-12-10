@@ -35,6 +35,9 @@ const ORDER: VariantId[] = [
   'bounty-hunter',
   'trick-or-treat',
   'fortune',
+  'cursed',
+  'infinite',
+  'out-of-time',
 ]
 
 /**

@@ -1,4 +1,4 @@
-import { Anchor, ListCollapse, Sparkles } from 'lucide-react'
+import { Anchor, Infinity as InfinityIcon, Skull } from 'lucide-react'
 import type { ReactNode } from 'react'
 import { OnboardingSheet } from './OnboardingSheet'
 
@@ -10,18 +10,20 @@ export function NewsSheet({ onClose }: { onClose: () => void }) {
   return (
     <OnboardingSheet
       title="Novedades"
-      subtitle="Lo que ha llegado a SpiritDex el 3 de noviembre."
+      subtitle="Lo que ha llegado a SpiritDex el 10 de diciembre."
       primaryLabel="¡A coleccionar!"
       onClose={onClose}
     >
-      <Item icon={Anchor} title="Minitemporada pirata">
-        12 espíritus nuevos de «Treasure Hunters» y su variante Afortunado.
+      <Item icon={InfinityIcon} title="Capítulo 8 T1">
+        10 espíritus nuevos de «Infinite», cada uno con su variante Infinito. Nox trae también
+        Out of Time.
       </Item>
-      <Item icon={Sparkles} title="Más en el C7 T4">
-        Miel, Sauce de un deseo y la variante Quack en cinco espíritus.
+      <Item icon={Anchor} title="Más piratas">
+        Squiplash, Lil' Uzi Vert Jr., Sir Oscar el Segundo, Mini Miku y Zee se suman a la
+        minitemporada.
       </Item>
-      <Item icon={ListCollapse} title="Temporadas plegables">
-        Toca el título de una temporada para plegarla. Las nuevas salen siempre arriba.
+      <Item icon={Skull} title="Maldito y Oro">
+        Dos variantes nuevas para los espíritus piratas que ya tenían Afortunado.
       </Item>
     </OnboardingSheet>
   )

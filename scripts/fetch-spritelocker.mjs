@@ -35,7 +35,16 @@ const LOCKER_VARIANT = {
   'trick-or-treat': 'tricktreat',
   quack: 'quack',
   fortune: 'jeweled',
+  cursed: 'cursed',
+  infinite: 'infinite',
+  'out-of-time': 'outoftime',
 }
+
+/** Nombres que cambian según la temporada (el Oro de la minitemporada es «liquidgold»). */
+const LOCKER_VARIANT_BY_SEASON = { c7ms: { gold: 'liquidgold' } }
+
+const lockerVariant = (season, variant) =>
+  LOCKER_VARIANT_BY_SEASON[season]?.[variant] ?? LOCKER_VARIANT[variant]
 
 /** Slugs de spritelocker que no salen de quitar los guiones al de spritecatch. */
 const SLUG_FIXES = { '8-bit': 'eightbit' }
@@ -80,7 +89,7 @@ async function main() {
     const season = entry.lockerSeason ?? 'c7s4'
     for (const [variant, source] of Object.entries(entry.variants)) {
       if (source !== 'spritelocker') continue
-      const url = `https://spritelocker.com/sprites/${season}/${slug}_${LOCKER_VARIANT[variant]}.webp`
+      const url = `https://spritelocker.com/sprites/${season}/${slug}_${lockerVariant(season, variant)}.webp`
       const dest =
         variant === 'base'
           ? resolve(OUT, `${id}.png`)

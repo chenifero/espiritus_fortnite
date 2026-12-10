@@ -14,6 +14,9 @@ export type VariantId =
   | 'bounty-hunter'
   | 'trick-or-treat'
   | 'fortune'
+  | 'cursed'
+  | 'infinite'
+  | 'out-of-time'
 
 export type Variant = {
   id: VariantId
@@ -24,12 +27,17 @@ export type Variant = {
 }
 
 export const variants: Variant[] = [
-  { id: 'base', name: 'Base', perk: 'Solo la habilidad normal.', seasons: ['c6', 'c7t3', 'c7t4', 'c7ms'] },
+  {
+    id: 'base',
+    name: 'Base',
+    perk: 'Solo la habilidad normal.',
+    seasons: ['c6', 'c7t3', 'c7t4', 'c7ms', 'c8t1'],
+  },
   {
     id: 'gold',
     name: 'Oro',
     perk: 'Triple de XP por eliminaciones.',
-    seasons: ['c7t3', 'c7t4'],
+    seasons: ['c7t3', 'c7t4', 'c7ms'],
   },
   {
     id: 'gummy',
@@ -96,6 +104,24 @@ export const variants: Variant[] = [
     name: 'Afortunado',
     perk: 'Revela los cofres cercanos (según spritecatch; spritelocker aún no lo da por confirmado).',
     seasons: ['c7ms'],
+  },
+  {
+    id: 'cursed',
+    name: 'Maldito',
+    perk: 'Más probabilidad de encontrar variantes raras, pero el agua te hace daño mientras lo llevas.',
+    seasons: ['c7ms'],
+  },
+  {
+    id: 'infinite',
+    name: 'Infinito',
+    perk: 'Genera polvo de espíritu con el tiempo mientras estás en un lugar Infinite.',
+    seasons: ['c8t1'],
+  },
+  {
+    id: 'out-of-time',
+    name: 'Out of Time',
+    perk: 'Solo estética: variante de evento especial que de momento solo tiene Nox.',
+    seasons: ['c8t1'],
   },
 ]
 

@@ -1,6 +1,6 @@
 export type Rarity = 'raro' | 'epico' | 'legendario' | 'mitico'
 
-export type SeasonId = 'c6' | 'c7t3' | 'c7t4' | 'c7ms'
+export type SeasonId = 'c6' | 'c7t3' | 'c7t4' | 'c7ms' | 'c8t1'
 
 export type Sprite = {
   id: string
@@ -26,10 +26,16 @@ export type Season = {
 /** De la más nueva a la más antigua: el listado y los filtros siguen este orden. */
 export const seasons: Season[] = [
   {
+    id: 'c8t1',
+    name: 'Capítulo 8 T1 «Infinite»',
+    shortName: 'C8 T1',
+    description: 'Llegó el 5/12/2026. Todos tienen variante Infinito; Nox, además, Out of Time.',
+  },
+  {
     id: 'c7ms',
     name: 'Capítulo 7 Minitemporada «Treasure Hunters»',
     shortName: 'C7 Mini',
-    description: 'Espíritus piratas (v43.00, 1/11/2026), con la variante nueva Afortunado.',
+    description: 'Espíritus piratas (v43.00, 1/11/2026), con las variantes Afortunado, Maldito y Oro.',
   },
   {
     id: 'c7t4',
@@ -593,9 +599,10 @@ export const sprites: Sprite[] = [
   },
 
   // ─── Capítulo 7 Minitemporada «Treasure Hunters» ───
-  // Llegó con la v43.00 (1/11/2026). Datos y arte de spritelocker.com; la rareza
-  // sigue a spritelocker, que en 5 de ellos no coincide con spritecatch.
-  // Caracolófono y Dulces sueños solo tienen carta Normal.
+  // Llegó con la v43.00 (1/11/2026). Datos y arte de spritelocker.com, que ya
+  // coincide en rarezas con spritecatch. Squiplash, Lil' Uzi Vert Jr., Sir Oscar,
+  // Mini Miku y Zee, y las variantes Maldito y Oro, se añadieron el 10/12/2026.
+  // Caracolófono, Dulces sueños y Zee solo tienen carta Normal.
   {
     id: 'banano-pelado',
     name: 'Banano pelado',
@@ -603,7 +610,7 @@ export const sprites: Sprite[] = [
     season: 'c7ms',
     rarity: 'raro',
     ability: 'Marca las eliminaciones en el mapa; el radio aumenta con cada nivel.',
-    versions: 2,
+    versions: 4,
     kind: 'equipable',
   },
   {
@@ -613,7 +620,7 @@ export const sprites: Sprite[] = [
     season: 'c7ms',
     rarity: 'raro',
     ability: 'Recargas más rápido, con probabilidad de recuperar munición al recargar.',
-    versions: 2,
+    versions: 4,
     kind: 'equipable',
   },
   {
@@ -623,7 +630,7 @@ export const sprites: Sprite[] = [
     season: 'c7ms',
     rarity: 'raro',
     ability: 'Gastas menos resistencia al esprintar en el agua; al nivel máximo, subidón.',
-    versions: 2,
+    versions: 4,
     kind: 'equipable',
   },
   {
@@ -633,7 +640,7 @@ export const sprites: Sprite[] = [
     season: 'c7ms',
     rarity: 'raro',
     ability: 'Revela espíritus cercanos y da más objetos al abrir cofres enterrados.',
-    versions: 2,
+    versions: 4,
     kind: 'equipable',
   },
   {
@@ -643,7 +650,7 @@ export const sprites: Sprite[] = [
     season: 'c7ms',
     rarity: 'epico',
     ability: 'Probabilidad de botín extra en cofres del tesoro y sin daño por caída.',
-    versions: 2,
+    versions: 4,
     kind: 'equipable',
   },
   {
@@ -653,7 +660,7 @@ export const sprites: Sprite[] = [
     season: 'c7ms',
     rarity: 'epico',
     ability: 'Recuperas salud con el tiempo mientras estás en el agua.',
-    versions: 2,
+    versions: 4,
     kind: 'equipable',
   },
   {
@@ -663,7 +670,7 @@ export const sprites: Sprite[] = [
     season: 'c7ms',
     rarity: 'epico',
     ability: 'Revela mapas del tesoro y carteles de Se busca; al máximo genera un mapa del tesoro.',
-    versions: 2,
+    versions: 4,
     kind: 'equipable',
   },
   {
@@ -673,7 +680,16 @@ export const sprites: Sprite[] = [
     season: 'c7ms',
     rarity: 'epico',
     ability: 'Saltar a un banco de pesca lo pesca y te da botín extra.',
-    versions: 2,
+    versions: 4,
+    kind: 'equipable',
+  },
+  {
+    id: 'squiplash',
+    name: 'Squiplash',
+    season: 'c7ms',
+    rarity: 'epico',
+    ability: 'Suelta una bomba de humo curativa cuando te queda poca vida.',
+    versions: 4,
     kind: 'equipable',
   },
   {
@@ -693,7 +709,26 @@ export const sprites: Sprite[] = [
     season: 'c7ms',
     rarity: 'legendario',
     ability: 'Al aterrizar crea una onda expansiva que empuja a los enemigos.',
-    versions: 2,
+    versions: 4,
+    kind: 'equipable',
+  },
+  {
+    id: 'lil-uzi-vert-jr',
+    name: "Lil' Uzi Vert Jr.",
+    season: 'c7ms',
+    rarity: 'legendario',
+    ability: 'Crea un Salpicón saludable al recuperar escudo; se recarga antes con cada nivel.',
+    versions: 4,
+    kind: 'equipable',
+  },
+  {
+    id: 'sir-oscar',
+    name: 'Sir Oscar el Segundo',
+    nameEn: 'Sir Oscar the Second',
+    season: 'c7ms',
+    rarity: 'legendario',
+    ability: 'Tu pico hace más daño y, cuando se rompe tu escudo, ganas velocidad un momento.',
+    versions: 4,
     kind: 'equipable',
   },
   {
@@ -703,7 +738,7 @@ export const sprites: Sprite[] = [
     season: 'c7ms',
     rarity: 'mitico',
     ability: 'Abrir un cofre te da más velocidad de pico y de movimiento.',
-    versions: 2,
+    versions: 4,
     kind: 'equipable',
   },
   {
@@ -714,6 +749,127 @@ export const sprites: Sprite[] = [
     rarity: 'mitico',
     ability: 'Un objeto aleatorio en cada nivel; al máximo explota con botín mítico.',
     versions: 1,
+    kind: 'equipable',
+  },
+  {
+    id: 'mini-miku',
+    name: 'Mini Miku',
+    season: 'c7ms',
+    rarity: 'mitico',
+    ability: 'Hacer un gesto junto a otros jugadores crea una burbuja de amistad.',
+    versions: 4,
+    kind: 'equipable',
+  },
+  {
+    id: 'zee',
+    name: 'Zee',
+    season: 'c7ms',
+    rarity: 'mitico',
+    ability: 'Cargas de impulso del Punto Cero que se regeneran; más cargas con cada nivel.',
+    versions: 1,
+    kind: 'equipable',
+  },
+
+  // ─── Capítulo 8 T1 «Infinite» ───
+  // Llegó el 5/12/2026. Datos y arte de spritelocker.com, salvo Fin y Nox Infinito,
+  // que solo publica spritecatch. La rareza sigue a spritelocker (Burdie es Épico
+  // en spritecatch). Agua, Fantasma y Peeky Peely vuelven esta temporada, pero ya
+  // están en el C7 T3 y no se cuentan dos veces.
+  {
+    id: 'motitas',
+    name: 'Motitas',
+    nameEn: 'Specks',
+    season: 'c8t1',
+    rarity: 'raro',
+    ability: 'Tus otros espíritus del inventario se llevan parte de la XP que ganas.',
+    versions: 2,
+    kind: 'equipable',
+  },
+  {
+    id: 'cirujano',
+    name: 'Cirujano',
+    nameEn: 'Stitchup',
+    season: 'c8t1',
+    rarity: 'raro',
+    ability: 'Todas las curaciones curan más.',
+    versions: 2,
+    kind: 'equipable',
+  },
+  {
+    id: 'mecanico',
+    name: 'Mecánico',
+    nameEn: 'Fixem',
+    season: 'c8t1',
+    rarity: 'raro',
+    ability: 'Los vehículos en los que vas tienen más vida y gastan menos combustible.',
+    versions: 2,
+    kind: 'equipable',
+  },
+  {
+    id: 'burdie',
+    name: 'Burdie',
+    season: 'c8t1',
+    rarity: 'raro',
+    ability: 'Los aliados cercanos reciben parte de cada curación que usas.',
+    versions: 2,
+    kind: 'equipable',
+  },
+  {
+    id: 'durrry',
+    name: 'Durrry',
+    season: 'c8t1',
+    rarity: 'epico',
+    ability: 'Probabilidad de encontrar comida al saquear contenedores, y la comida cura más.',
+    versions: 2,
+    kind: 'equipable',
+  },
+  {
+    id: 'paladin',
+    name: 'Paladín',
+    nameEn: 'Maddival',
+    season: 'c8t1',
+    rarity: 'epico',
+    ability: 'Cuando se rompe tu escudo aparece una Burbuja de Escudo Jr. sobre ti.',
+    versions: 2,
+    kind: 'equipable',
+  },
+  {
+    id: 'nox',
+    name: 'Nox',
+    season: 'c8t1',
+    rarity: 'legendario',
+    ability: 'Reduce todos los tiempos de enfriamiento y de recarga.',
+    versions: 3,
+    kind: 'equipable',
+  },
+  {
+    id: 'camuflaje',
+    name: 'Camuflaje',
+    nameEn: 'Cammo',
+    season: 'c8t1',
+    rarity: 'legendario',
+    ability: 'Munición en cada nivel; al nivel máximo, cada eliminación da munición.',
+    versions: 2,
+    kind: 'equipable',
+  },
+  {
+    id: 'bandido',
+    name: 'Bandido',
+    nameEn: 'Dirk',
+    season: 'c8t1',
+    rarity: 'legendario',
+    ability: 'Quedarte agachado unos segundos te camufla un rato.',
+    versions: 2,
+    kind: 'equipable',
+  },
+  {
+    id: 'fin',
+    name: 'Fin',
+    season: 'c8t1',
+    rarity: 'mitico',
+    ability:
+      'Al nivel máximo puedes llevar dos objetos de rareza Infinite; eliminar a otros Infinites lo sube al máximo.',
+    versions: 2,
     kind: 'equipable',
   },
 ]
